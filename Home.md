@@ -4,4 +4,4 @@ Welcome to the terraform-provider-sakuracloud wiki!
 
 - [Getting started guide/スタートガイド](StartGuide)
 
-- [Configuration reference/設定リファレンス](Installation)
+- [Configuration reference/設定リファレンス](Configuration)
