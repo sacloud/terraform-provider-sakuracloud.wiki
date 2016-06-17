@@ -66,7 +66,7 @@ Available commands are:
 ```bash
 $ cd ~/terraform
 # ダウンロード
-$ curl -L https://github.com/yamamoto-febc/terraform-provider-sakuracloud/releases/download/v0.3.4-RC/terraform-provider-sakuracloud_linux-amd64.zip > terraform-provider-sakuracloud.zip
+$ curl -L https://github.com/yamamoto-febc/terraform-provider-sakuracloud/releases/download/v0.3.4-RC/terraform-provider-sakuracloud_darwin-amd64.zip > terraform-provider-sakuracloud.zip
 # 展開
 $ unzip terraform-provider-sakuracloud.zip
 
