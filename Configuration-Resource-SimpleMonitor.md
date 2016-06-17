@@ -22,7 +22,7 @@ resource "sakuracloud_simple_monitor" "mymonitor" {
 |パラメーター             |必須  |名称                |初期値     |設定値                    |補足                                      |
 |-----------------------|:---:|--------------------|:--------:|------------------------|------------------------------------------|
 | `target`              | ◯   | 監視対象名(IPアドレス) | -    | 文字列                  | 監視対象のFQDNまたはIPアドレス |
-| `health_check`        | ◯   | 監視方法          | -       | マップ           | 詳細は[`health_check`](#シンプル監視-sakuracloud_simple_monitor_パラメーター_health_check)を参照 |
+| `health_check`        | ◯   | 監視方法          | -       | マップ           | 詳細は[`health_check`](#health_check)を参照 |
 | `description`         | -   | 説明             | -       | 文字列 | - |
 | `tags`                | -   | タグ             | -       | リスト(文字列) | - |
 | `notify_email_enabled`| -   | Eメール通知有効    | `true`  | `true`<br />`false` | - |
@@ -52,7 +52,7 @@ resource "sakuracloud_simple_monitor" "mymonitor" {
 |---------------|-----------------|--------------------------------------------|
 | `id`                   | ID              | -                                          |
 | `target`               | 監視対象名(IPアドレス)| -                                          |
-| `health_check`         | 監視方法          | 詳細は[`health_check`](#シンプル監視-sakuracloud_simple_monitor_パラメーター_health_check)を参照 |
+| `health_check`         | 監視方法          | 詳細は[`health_check`](#health_check)を参照 |
 | `description`          | 説明             | -                                          |
 | `tags`                 | タグ             | -                                          |
 | `notify_email_enabled` | Eメール通知有効    | -                                          |
