@@ -14,6 +14,6 @@
   - [ブリッジ(`sakuracloud_bridge`)](Configuration-Resource-Bridge)
   - [スタートアップスクリプト(`sakuracloud_note`)](Configuration-Resource-Note)
   - [公開鍵(`sakuracloud_ssh_key`)](Configuration-Resource-SSHKey)
-  - [DNSゾーン(`sakuracloud_dns`)](Configuration-Resource-DNS)
+  - [DNS(`sakuracloud_dns`)](Configuration-Resource-DNS)
   - [GSLB(`sakuracloud_gslb`)](Configuration-Resource-GSLB)
   - [シンプル監視(`sakuracloud_simple_monitor`)](Configuration-Resource-SimpleMonitor)
