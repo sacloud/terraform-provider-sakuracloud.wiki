@@ -1,4 +1,5 @@
-# DNS(sakuracloud_dns/sakuracloud_dns_record)
+# DNS(sakuracloud_dns / record)
+
 
 **全ゾーン共通のグローバルリソースです。**
 
