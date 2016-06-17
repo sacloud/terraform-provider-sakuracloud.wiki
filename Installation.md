@@ -2,9 +2,9 @@
 
 ## 目次
 
-1. [Terraformのセットアップ](#installation-インストール_terraformのセットアップ)
-1. [Terraform for さくらのクラウドのセットアップ](#installation-インストール_terraform-for-さくらのクラウドのセットアップ)
-1. [さくらのクラウドAPIキーの取得](#installation-インストール_さくらのクラウドapiキーの取得)
+1. [Terraformのセットアップ](#Terraformのセットアップ)
+1. [Terraform for さくらのクラウドのセットアップ](#Terraform-for-さくらのクラウドのセットアップ)
+1. [さくらのクラウドAPIキーの取得](#さくらのクラウドAPIキーの取得)
 
 ## Terraformのセットアップ
 
