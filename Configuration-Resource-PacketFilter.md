@@ -27,7 +27,7 @@ resource "sakuracloud_packet_filter" "myfilter" {
 |パラメーター         |必須  |名称                |初期値     |設定値                    |補足                                          |
 |-------------------|:---:|--------------------|:--------:|------------------------|----------------------------------------------|
 | `name`            | ◯   | スイッチ名           | -        | 文字列                  | - |
-| `expressions`     | ◯   | フィルタルール        | -        | リスト(マップ)           | 詳細は[`expressions`](#パケットフィルタ-sakuracloud_packet_filter_パラメーター_expressions)を参照 |
+| `expressions`     | ◯   | フィルタルール        | -        | リスト(マップ)           | 詳細は[`expressions`](#expressions)を参照 |
 | `description`     | -   | 説明  | - | 文字列 | - |
 | `tags`            | -   | タグ | - | リスト(文字列) | - |
 | `zone`            | -   | ゾーン | - | `is1b`<br />`tk1a`<br />`tk1v` | - |
@@ -54,4 +54,4 @@ resource "sakuracloud_packet_filter" "myfilter" {
 | `description` | 説明             | -                                          |
 | `tags`        | タグ             | -                                          |
 | `zone`        | ゾーン           | -                                          |
-| `expressions` | フィルタルール    | [`expressions`](#パケットフィルタ-sakuracloud_packet_filter_パラメーター_expressions)のリスト |
+| `expressions` | フィルタルール    | [`expressions`](#expressions)のリスト |
