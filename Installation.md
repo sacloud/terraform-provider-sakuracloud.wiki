@@ -5,6 +5,7 @@
 1. [Terraformのセットアップ](#terraformのセットアップ)
 1. [Terraform for さくらのクラウドのセットアップ](#terraform-for-さくらのクラウドのセットアップ)
 1. [さくらのクラウドAPIキーの取得](#さくらのクラウドapiキーの取得)
+1. (付録)[Dockerでの実行](#dockerでの実行)
 
 ## Terraformのセットアップ
 
@@ -97,3 +98,29 @@ $ unzip terraform-provider-sakuracloud.zip
 #### 発行されたAPIキーの確認
 
 ![04_APIキー.png](images/apikey04.png "04_APIキー.png")
+
+## Dockerでの実行
+
+手軽に試せるようにTerraformとTerraform for さくらのクラウドを同梱したDockerイメージを用意しています。
+
+[Terraform for さくらのクラウド Dockerイメージ](https://hub.docker.com/r/sacloud/terraform/)
+
+以下のように実行します。
+
+#### Dockerでの実行
+```bash
+$ docker run -it --rm \
+         -e SAKURACLOUD_ACCESS_TOKEN=[さくらのクラウド APIトークン] \
+         -e SAKURACLOUD_ACCESS_TOKEN_SECRET=[さくらのクラウド APIシークレット] \
+         -v $PWD:/work \
+         sacloud/terraform apply
+```
+
+#### docker-composeでの実行
+```bash
+# あらかじめ以下コマンドで必要な設定ファイルをダウンロード/編集しておく
+# curl -LO https://github.com/yamamoto-febc/terraform-for-sakuracloud-docker/raw/master/docker-compose.yml
+# curl -L https://github.com/yamamoto-febc/terraform-for-sakuracloud-docker/raw/master/env-sample > .env
+
+$ docker-compose run --rm terraform apply
+```
