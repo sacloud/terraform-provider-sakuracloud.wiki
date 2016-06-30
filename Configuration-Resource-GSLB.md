@@ -39,6 +39,7 @@ resource "sakuracloud_gslb_server" "gslb02" {
 | `name`            | ◯   | GSLB名        | -        | 文字列                  | - |
 | `health_check`    | ◯   | ヘルスチェック  | -        | マップ                  | 詳細は[`health_check`](#health_check)を参照    |
 | `weighted`        | -   | 重み付け応答    | `false` | `true`<br />`false` | `true`:有効<br />`false`:無効 |
+| `sorry_server`     | -   | ソーリーサーバー  | -      | 文字列 | - |
 | `description`     | -   | 説明  | -      | 文字列 | - |
 | `tags`            | -   | タグ | -      | リスト(文字列) | - |
 
@@ -61,6 +62,7 @@ resource "sakuracloud_gslb_server" "gslb02" {
 | `name`        | GSLB名           | -                                          |
 | `health_check`| ヘルスチェック     | 詳細は[`health_check`](#health_check)を参照                                          |
 | `weighted`    | 重み付け応答      | -                                          |
+| `sorry_server` | ソーリーサーバー  | -                                          |
 | `description` | 説明             | -                                          |
 | `tags`        | タグ             | -                                          |
 | `FQDN`        | GSLB-FQDN       | GSLB作成時に割り当てられるFQDN<br />ロードバランシングしたいホスト名をFQDNのCNAMEとしてDNS登録する    |
