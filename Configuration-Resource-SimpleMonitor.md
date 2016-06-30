@@ -37,6 +37,7 @@ resource "sakuracloud_simple_monitor" "mymonitor" {
 | `protocol`     | ◯   | プロトコル        | -        | `http`<br />`https`<br />`ping`<br />`tcp`<br />`dns`<br />`ssh`<br />`smtp`<br />`pop3`<br />`snmp`| - |
 | `dalay_loop`   | -   | チェック間隔(秒)        | `60`        | 数値                  | `60`〜`3600` |
 | `path`         | △   | パス  | - | 文字列 | プロトコルが`http`または`https`の場合のみ有効かつ必須 |
+| `host_header`  | △   | HOSTヘッダ  | - | 文字列 | プロトコルが`http`または`https`の場合のみ有効 |
 | `status`       | △   | レスポンスコード | - | 文字列 | プロトコルが`http`または`https`の場合のみ有効かつ必須 |
 | `port`         | △   | ポート番号 | - | 数値 | プロトコルが`tcp`,`ssh`,`smtp`,`pop3`の場合のみ有効かつ必須 |
 | `qname`        | △   | 問合せFQDN | - | 数値 | プロトコルが`dns`の場合のみ有効かつ必須 |
