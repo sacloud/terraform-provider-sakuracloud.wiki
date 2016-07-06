@@ -1,7 +1,5 @@
 Welcome to the terraform-provider-sakuracloud wiki!
 
-- [Installation/インストール](Installation)
+ドキュメントは以下のページから参照してください。
 
-- [Getting started guide/スタートガイド](http://qiita.com/yamamoto-febc/items/ae92cd258cf040957487)
-
-- [Configuration reference/設定リファレンス](Configuration)
+[Document:Home](https://github.com/yamamoto-febc/terraform-provider-sakuracloud/blob/master/docs/home.md)
